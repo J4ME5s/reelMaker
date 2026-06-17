@@ -1,0 +1,10 @@
+# ignore local video and audio files
+*.mp4
+*.mp3
+*.tmp
+
+# ignore local panels and temp caches
+panels/
+env/
+__pycache__/
+TEMP_MPY*
